@@ -1,0 +1,6 @@
+[2025-08-08 17:41:27.879514] FAILED ORDER: 'NoneType' object has no attribute 'stock'
+[2025-08-08 17:41:27.883159] FAILED ORDER: 'NoneType' object has no attribute 'stock'
+[2025-08-08 17:41:27.889492] FAILED ORDER: 'NoneType' object has no attribute 'stock'
+[2025-08-08 17:46:21.302047] FAILED ORDER: 'NoneType' object has no attribute 'stock'
+[2025-08-08 17:46:21.306333] FAILED ORDER: 'NoneType' object has no attribute 'stock'
+[2025-08-08 17:46:21.310349] FAILED ORDER: 'NoneType' object has no attribute 'stock'

@@ -1,0 +1,4 @@
+order_id,customer_id,order_date,final_amount,status
+1,1,2025-08-08 12:17:57.677350,119.32829999999998,completed
+2,2,2025-08-08 12:17:57.702247,1294.340985,completed
+3,1,2025-08-08 12:17:57.717929,2766.75,completed

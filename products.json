@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Laptop Pro 15",
+    "price": 1299.99,
+    "stock": 50
+  },
+  {
+    "name": "Wireless Mouse",
+    "price": 25.5,
+    "stock": 200
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "price": 75.0,
+    "stock": 100
+  },
+  {
+    "name": "4K UHD Monitor",
+    "price": 350.0,
+    "stock": 75
+  },
+  {
+    "name": "USB-C Hub",
+    "price": 45.99,
+    "stock": 150
+  },
+  {
+    "id": 1,
+    "name": "Gaming Headset",
+    "price": 89.99,
+    "stock": 40
+  },
+  {
+    "id": 2,
+    "name": "Smartphone Stand",
+    "price": 19.99,
+    "stock": 100
+  },
+  {
+    "id": 8,
+    "name": "Gaming Headset",
+    "price": 89.99,
+    "stock": 40
+  },
+  {
+    "id": 9,
+    "name": "Smartphone Stand",
+    "price": 19.99,
+    "stock": 100
+  },
+  {
+    "id": 1,
+    "name": "Gaming Headset",
+    "price": 89.99,
+    "stock": 40
+  },
+  {
+    "id": 2,
+    "name": "Smartphone Stand",
+    "price": 19.99,
+    "stock": 100
+  },
+  {
+    "id": 8,
+    "name": "Gaming Headset",
+    "price": 89.99,
+    "stock": 40
+  },
+  {
+    "id": 9,
+    "name": "Smartphone Stand",
+    "price": 19.99,
+    "stock": 100
+  },
+  {
+    "id": 1,
+    "name": "Gaming Headset",
+    "price": 89.99,
+    "stock": 40
+  },
+  {
+    "id": 2,
+    "name": "Smartphone Stand",
+    "price": 19.99,
+    "stock": 100
+  }
+]
